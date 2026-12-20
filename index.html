@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MURITHADOL — Real Estate Management | Luxury Homes</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{font-family:'Inter',sans-serif}
+  .serif{font-family:'Playfair Display',serif}
+  html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+  .hero-img{will-change:transform}
+  .reveal{opacity:0;transform:translateY(60px)}
+  .card-img{transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+  .card:hover .card-img{transform:scale(1.08)}
+  ::selection{background:#C8A96A;color:#000}
+  .gold{color:#C8A96A}
+  .marquee{animation:marquee 18s linear infinite}
+  @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+</style>
+</head>
+<body class="bg-[#0E0E0C] text-white overflow-x-hidden">
+
+<!-- NAV -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-5 md:px-10 py-4 bg-black/30 backdrop-blur-md border-b border-white/10">
+  <div class="text-xl md:text-2xl font-black tracking-[0.2em]">MURITHA<span class="gold">DOL</span></div>
+  <nav class="hidden md:flex gap-8 text-[13px] tracking-widest text-white/70">
+    <a href="#listings" class="hover:text-white">LISTINGS</a>
+    <a href="#services" class="hover:text-white">SERVICES</a>
+    <a href="#about" class="hover:text-white">ABOUT</a>
+    <a href="#contact" class="hover:text-white">CONTACT</a>
+  </nav>
+  <a href="https://wa.me/2340000000000" class="bg-[#C8A96A] text-black px-4 py-2.5 rounded-full text-[13px] font-semibold">Book Inspection →</a>
+</header>
+
+<!-- HERO -->
+<section class="relative h-[105vh] overflow-hidden">
+  <img id="heroImg" src="house1.jpg" class="hero-img absolute inset-0 w-full h-[120%] object-cover" alt="Luxury Villa Pool">
+  <div class="absolute inset-0 bg-gradient-to-t from-[#0E0E0C] via-black/30 to-black/20"></div>
+  <div class="relative z-10 h-full flex flex-col justify-end px-5 md:px-10 pb-24">
+    <p class="text-[#C8A96A] tracking-[0.35em] text-xs md:text-sm mb-3">REAL ESTATE MANAGEMENT • NIGERIA</p>
+    <h1 class="serif text-[52px] leading-[0.95] md:text-[110px] font-black">LIVE LIKE<br><span class="italic font-medium gold">A MILLION</span><br>DOLLARS.</h1>
+    <p class="max-w-md text-white/70 mt-5 text-sm md:text-base">Premium villas, smart homes & managed properties. From inspection to keys — Murithadol handles everything for you.</p>
+    <div class="flex gap-3 mt-7">
+      <a href="#listings" class="bg-white text-black px-6 py-3.5 rounded-full font-semibold text-sm">Explore Homes</a>
+      <a href="#services" class="border border-white/40 px-6 py-3.5 rounded-full font-semibold text-sm">Our Services</a>
+    </div>
+  </div>
+  <div class="absolute bottom-6 right-6 z-10 text-right hidden md:block"><p class="text-3xl serif">₦ • $ • Luxury</p><p class="text-xs text-white/60">Trusted Management</p></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="bg-[#C8A96A] text-black py-3 overflow-hidden whitespace-nowrap font-bold tracking-widest text-sm">
+  <div class="marquee inline-flex gap-8"><span>BUY • SELL • RENT • MANAGE • INSPECTION •&nbsp;</span><span>BUY • SELL • RENT • MANAGE • INSPECTION •&nbsp;</span></div>
+</div>
+
+<!-- LISTINGS -->
+<section id="listings" class="px-5 md:px-10 py-16 md:py-24">
+  <div class="flex justify-between items-end mb-8"><div><p class="gold tracking-[0.3em] text-xs">FEATURED LISTINGS</p><h2 class="serif text-4xl md:text-6xl font-black mt-2">Homes That<br>Speak Luxury</h2></div><p class="hidden md:block text-white/60 max-w-xs text-sm">These are the exact style Murithadol delivers — clean, calm, expensive.</p></div>
+  <div class="grid md:grid-cols-3 gap-5">
+    <article class="card reveal group bg-[#1A1A17] rounded-[24px] overflow-hidden">
+      <div class="h-[340px] overflow-hidden"><img src="house1.jpg" class="card-img w-full h-full object-cover"></div>
+      <div class="p-5"><div class="flex justify-between"><h3 class="serif text-2xl">The Pool Villa</h3><span class="bg-green-500/20 text-green-300 text-xs px-2 py-1 rounded-full h-fit">Available</span></div><p class="text-white/60 text-sm mt-1">Modern Villa • Pool • Garden • 5 Bed</p><p class="mt-4 text-xl font-bold">₦450,000,000 <span class="text-sm font-normal text-white/50">/ For Sale</span></p><a href="#contact" class="block mt-4 text-center bg-white text-black py-3 rounded-full font-semibold text-sm">View Details →</a></div>
+    </article>
+    <article class="card reveal group bg-[#1A1A17] rounded-[24px] overflow-hidden">
+      <div class="h-[340px] overflow-hidden"><img src="house2.jpg" class="card-img w-full h-full object-cover"></div>
+      <div class="p-5"><div class="flex justify-between"><h3 class="serif text-2xl">The Warm Kitchen</h3><span class="bg-yellow-500/20 text-yellow-300 text-xs px-2 py-1 rounded-full h-fit">Hot Deal</span></div><p class="text-white/60 text-sm mt-1">Smart Home • Island Kitchen • 4 Bed</p><p class="mt-4 text-xl font-bold">₦280,000,000 <span class="text-sm font-normal text-white/50">/ For Sale</span></p><a href="#contact" class="block mt-4 text-center bg-white text-black py-3 rounded-full font-semibold text-sm">View Details →</a></div>
+    </article>
+    <article class="card reveal group bg-[#1A1A17] rounded-[24px] overflow-hidden">
+      <div class="h-[340px] overflow-hidden"><img src="house3.jpg" class="card-img w-full h-full object-cover"></div>
+      <div class="p-5"><div class="flex justify-between"><h3 class="serif text-2xl">The Dark Suite</h3><span class="bg-blue-500/20 text-blue-300 text-xs px-2 py-1 rounded-full h-fit">For Rent</span></div><p class="text-white/60 text-sm mt-1">Luxury Bedroom • Cinema • Work Space</p><p class="mt-4 text-xl font-bold">₦8,500,000 <span class="text-sm font-normal text-white/50">/ Per Year</span></p><a href="#contact" class="block mt-4 text-center bg-white text-black py-3 rounded-full font-semibold text-sm">View Details →</a></div>
+    </article>
+  </div>
+</section>
+
+<!-- SERVICES + STATS -->
+<section id="services" class="px-5 md:px-10 py-14">
+  <div class="grid md:grid-cols-4 gap-4 text-center">
+    <div class="reveal bg-[#1A1A17] p-6 rounded-3xl"><p class="serif text-4xl gold">120+</p><p class="text-white/60 text-sm mt-1">Properties Managed</p></div>
+    <div class="reveal bg-[#1A1A17] p-6 rounded-3xl"><p class="serif text-4xl gold">98%</p><p class="text-white/60 text-sm mt-1">Happy Clients</p></div>
+    <div class="reveal bg-[#1A1A17] p-6 rounded-3xl"><p class="serif text-4xl gold">24/7</p><p class="text-white/60 text-sm mt-1">Support & Inspection</p></div>
+    <div class="reveal bg-[#1A1A17] p-6 rounded-3xl"><p class="serif text-4xl gold">100%</p><p class="text-white/60 text-sm mt-1">Verified Listings</p></div>
+  </div>
+  <div class="grid md:grid-cols-3 gap-4 mt-5">
+    <div class="reveal border border-white/10 p-7 rounded-3xl"><h3 class="serif text-2xl">🏠 Buy & Sell</h3><p class="text-white/60 text-sm mt-2">We find verified buyers and sellers, negotiate for you, handle documents.</p></div>
+    <div class="reveal border border-white/10 p-7 rounded-3xl"><h3 class="serif text-2xl">🔑 Rent & Manage</h3><p class="text-white/60 text-sm mt-2">We manage your house, collect rent, handle tenants and maintenance.</p></div>
+    <div class="reveal border border-white/10 p-7 rounded-3xl"><h3 class="serif text-2xl">📍 Inspection Tour</h3><p class="text-white/60 text-sm mt-2">Book a physical or video inspection. See the house before you pay anything.</p></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="px-5 md:px-10 py-16 grid md:grid-cols-2 gap-10 items-center">
+  <img src="house2.jpg" class="reveal rounded-[28px] h-[420px] w-full object-cover">
+  <div><p class="gold tracking-[0.3em] text-xs">WHY MURITHADOL</p><h2 class="serif text-4xl md:text-5xl font-black mt-3 leading-tight">We Don't Just<br>Sell Houses.<br><span class="gold italic">We Manage Lifestyles.</span></h2><p class="text-white/65 mt-4 leading-relaxed">Murithadol is a modern real estate management brand. No wahala, no scam, no fake pictures. What you see is what you get — luxury, verified, and well-managed.</p><ul class="mt-5 space-y-2 text-sm text-white/80"><li>✓ Verified properties only</li><li>✓ Transparent pricing</li><li>✓ Full management after purchase</li></ul></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="mx-5 md:mx-10 mb-16 bg-[#C8A96A] text-black rounded-[32px] p-7 md:p-12 grid md:grid-cols-2 gap-8">
+  <div><h2 class="serif text-4xl md:text-5xl font-black leading-tight">Ready To<br>Find Your<br>Home?</h2><p class="mt-3 font-medium">Tell us your budget and location. We go send you 3 perfect options in 24 hours.</p><p class="mt-6 text-sm font-bold">📞 WhatsApp: +234 000 000 0000<br>📍 Ado-Ekiti • Lagos • Abuja<br>📧 hello@murithadol.com</p></div>
+  <form onsubmit="alert('Message sent! Murithadol go contact you soon.');return false;" class="bg-white p-5 rounded-3xl space-y-3">
+    <input required placeholder="Your Name" class="w-full border p-3.5 rounded-xl outline-none">
+    <input required placeholder="WhatsApp Number" class="w-full border p-3.5 rounded-xl outline-none">
+    <select class="w-full border p-3.5 rounded-xl"><option>Buy a House</option><option>Rent a House</option><option>Manage My Property</option><option>Book Inspection</option></select>
+    <input placeholder="Budget e.g ₦50,000,000" class="w-full border p-3.5 rounded-xl outline-none">
+    <button class="w-full bg-black text-white py-4 rounded-xl font-bold">Send Request →</button>
+    <p class="text-center text-xs text-black/60">No spam. Only real houses.</p>
+  </form>
+</section>
+
+<footer class="text-center pb-8 text-white/40 text-sm">© 2026 MURITHADOL — Real Estate Management. Built for luxury.</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+  const lenis = new Lenis({ duration: 1.2, smoothWheel: true });
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add((t)=> lenis.raf(t*1000));
+  gsap.ticker.lagSmoothing(0);
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.to("#heroImg",{ yPercent: 18, ease:"none", scrollTrigger:{ trigger:"section", start:"top top", end:"bottom top", scrub:true }});
+  gsap.utils.toArray(".reveal").forEach(el=>{
+    gsap.to(el,{opacity:1,y:0,duration:1,ease:"power3.out",scrollTrigger:{trigger:el,start:"top 85%"}});
+  });
+</script>
+</body>
+</html>
